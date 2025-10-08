@@ -18,3 +18,5 @@
 * 1 alicate de corte
 * 1 alicate de bico
 * 1 chave philips
+* Ferro de solda
+* Estanho
