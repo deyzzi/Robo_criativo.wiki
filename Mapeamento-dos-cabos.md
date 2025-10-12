@@ -35,6 +35,9 @@ Pin15 — IN4
 
 Pin16 — Vlogic (5V)
 
+<img width="1232" height="1296" alt="500296459-ebf2c6b1-7383-4a02-b47b-b404fe37a847" src="https://github.com/user-attachments/assets/c8973799-29da-458b-88f2-5283329114df" />
+
+
 # Guia para montar o nosso robô
 ## 🔌 Montagem do Hardware — Robô Autônomo com Arduino UNO e L293D
 
