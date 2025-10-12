@@ -2,7 +2,8 @@
 
 <img width="829" height="506" alt="image" src="https://github.com/user-attachments/assets/094f3963-979b-45ec-acd4-6e528a40a5d6" />
 
-### Pinout L293D -- números de pinos 
+**********************************************************
+### Pinout L293D — números de pinos 
 Pin 1 — EN1 (habilita OUT1+OUT2)
 
 Pin 2 — IN1
@@ -37,14 +38,14 @@ Pin16 — Vlogic (5V)
 
 <img width="1232" height="1296" alt="500296459-ebf2c6b1-7383-4a02-b47b-b404fe37a847" src="https://github.com/user-attachments/assets/c8973799-29da-458b-88f2-5283329114df" />
 
-
+**********************************************
 # Guia para montar o nosso robô
 ## 🔌 Montagem do Hardware — Robô Autônomo com Arduino UNO e L293D
 
 Este guia mostra o passo a passo para montar o circuito do robô autônomo com Arduino UNO, ponte H L293D, motores DC e o sensor ultrassônico HC-SR04.
 
+**********************************************
 ## 🧩 Componentes Utilizados
-
 
 Componente | Quantidade | Função
 -- | -- | --
@@ -56,6 +57,7 @@ Protoboard | 1 | Conexão dos componentes
 Bateria 9V | 1 | Alimentação dos motores
 Jumpers (macho-macho) | ~20 | Fios de ligação
 
+*************************************************
 ## ⚙️ Conexões do Circuito
 ### 🟦 Conexões do L293D
 
@@ -76,6 +78,7 @@ Pino L293D | Função | Conexão
 15 (IN4) | Entrada Motor B | Pino 10 (Arduino)
 16 | Alimentação lógica | 5V (Arduino)
 
+*************************************************
 ## 🟨 Conexões do Sensor HC-SR04
 
 Pino HC-SR04 | Conexão Arduino
@@ -85,6 +88,7 @@ GND | GND
 TRIG | D2
 ECHO | D3
 
+*************************************************
 ## 🟥 Conexões de Alimentação
 
 Fonte | Destino
